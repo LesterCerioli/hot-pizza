@@ -1,4 +1,4 @@
-# SAS de Pizzaria
+# Pizzeria SaaS
 
 A pizza platform where different pizarias are connected to receive customer orders.
 
