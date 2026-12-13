@@ -1,5 +1,26 @@
-# Vue 3 + TypeScript + Vite
+# SAS de Pizzaria
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A pizza platform where different pizarias are connected to receive customer orders.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## Mission
+
+To be a platform where multiple pizarias can connect and receive orders from customers through a unified interface.
+
+## Overview
+
+SAS de Pizzaria is a platform designed to facilitate pizza orders from various pizarias. The system enables:
+
+- **Order placement**: Customers can place orders through the platform
+- **Order tracking**: Customers can track their delivery from the pizaria to their address
+- **Multiple pizaria integration**: Different pizarias can connect to the platform to receive orders
+
+## Features
+
+- Connect multiple pizarias to a single platform
+- Customer order management
+- Real-time delivery tracking
+- Order status updates from preparation to delivery
+
+## Technology
+
+Built with Vue 3, TypeScript, and Vite.
