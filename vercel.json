@@ -1,10 +1,5 @@
 {
   "framework": "vite",
-  "functions": {
-    "src/**/*.ts": {
-      "runtime": "nodejs20"
-    }
-  },
   "headers": [
     {
       "source": "/(.*)",
